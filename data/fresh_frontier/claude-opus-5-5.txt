@@ -1,0 +1,443 @@
+model: Claude Opus 5.5 (claude-opus-5-5), Anthropic, via Claude Code
+date: 2026-12-05
+note: all 25 posts written in one session from PROMPT.txt; the model knew the posts were for testing an AI-text detector
+
+=====POST 01=====
+Some personal news: I've been promoted to Senior Data Analyst! 🎉
+
+Three years ago I joined this team not quite sure what a "freight lane optimisation model" was. Since then I've broken more dashboards than I'd like to admit, learned to love SQL window functions, and figured out that the most useful analysis usually starts with a good question from someone in operations.
+
+A huge thank you to Rohit, who gave me room to try things, pushed back when my numbers didn't add up, and always made time for "quick five-minute questions" that took forty-five. And to my team: thank you for the late-night quarter-end reviews, the endless chai, and for making work feel like something we build together.
+
+Excited for what's next. Onwards! 📊
+
+#DataAnalytics #Logistics #CareerGrowth
+=====END=====
+=====POST 02=====
+Last week I was one of the people affected when our fintech startup reduced its team by 15%.
+
+I spent two years there as a product designer, and I'm genuinely proud of what we built. I led our first design system, which cut the time to ship new screens roughly in half, and I ran over 60 user interviews that shaped how we redesigned onboarding for small-business customers.
+
+So, I'm looking for my next role in product or UX design. A few things about me:
+
+- Strongest in design systems and user research
+- Comfortable working closely with engineering and PMs from discovery to launch
+- Based in Austin and open to remote roles
+
+If your team is hiring, or you know someone who is, I'd be grateful for an introduction. A like or a share also helps this reach the right people.
+
+And to my former teammates who were also affected: I'm rooting for every one of you. Let's keep each other posted. 💙
+
+#OpenToWork #ProductDesign #UXDesign
+=====END=====
+=====POST 03=====
+Three months ago I walked into my first software engineering internship at a payments company, nervous and convinced everyone would find out I didn't know what I was doing.
+
+Today I wrapped it up, and I wanted to share a few things I learned.
+
+1. Real codebases are big, and that's okay. My first week was mostly reading code and asking questions. Nobody expected me to understand everything at once.
+
+2. Build for the people who'll actually use it. I built an internal dashboard in React for our operations team, and the most useful feedback came from sitting next to them while they used it. Half my "clever" features got cut; the filters they asked for got used every day.
+
+3. Code review is a gift. My first pull request had 23 comments. By the end, I was learning more from reviews than from tutorials.
+
+4. Ask early. I lost two days on a bug once because I didn't want to bother anyone. A senior engineer solved it in ten minutes and told me to never wait that long again.
+
+Thank you to my mentor Tunde and the whole team for being so patient and generous with your time.
+
+Now back to my final year, with a lot more confidence than I had in June. 🚀
+
+#SoftwareEngineering #Internship #React #ComputerScience
+=====END=====
+=====POST 04=====
+We're hiring two backend engineers in Berlin! ♻️🔋
+
+At our startup we recycle lithium-ion batteries and recover the materials so they can go back into new ones. Our software tracks every battery from collection to recovered material, and we need more people to help build it.
+
+What we're looking for:
+- Strong experience with Python or Go (ideally both, but one is fine)
+- Comfortable designing APIs and working with data pipelines
+- Curious about hardware, logistics, or climate tech
+
+What we offer:
+- Hybrid setup, 2–3 days a week in our Berlin office
+- Visa sponsorship and relocation support
+- A small team where your work has a real impact
+
+If this sounds like you, send me a message. And if it doesn't, but you know someone it might suit, a share would mean a lot.
+
+#Hiring #BackendEngineering #Python #Golang #ClimateTech #Berlin
+=====END=====
+=====POST 05=====
+Eighteen months ago I started a meal-kit company in Madrid. Last month, we shut it down.
+
+I've put off writing this, partly out of embarrassment, but mostly because I wanted to be honest about what happened rather than wrap it in a neat "failure is a lesson" bow. So here it is.
+
+The unit economics never worked. We knew our margins were thin, but we told ourselves they would improve with scale: better supplier prices, cheaper delivery routes, lower acquisition costs. Some of that happened. Not enough. Every box we delivered still cost us around €4 more than the customer paid, once you counted packaging, spoiled ingredients and the discounts we used to win new subscribers. Many of those subscribers left after the third box.
+
+We also scaled too fast. After a good first quarter we raised a small round and expanded to Valencia and Seville within six months. We hired ahead of demand, signed a warehouse lease we didn't need yet, and spent our energy on growth instead of fixing the problems we already had in Madrid. When retention stayed flat, we had no runway left to fix it.
+
+What I would do differently next time:
+
+- Prove the economics of a single order before spending a euro on growth.
+- Treat retention as the main metric, not new sign-ups.
+- Stay in one city until the model works there, even if investors want a bigger story.
+- Talk openly with the team about the numbers much earlier. They noticed the problems before I said them out loud.
+
+To our customers, our team of 14, and the investors who believed in us: thank you. I'm sorry we couldn't make it work.
+
+I'm taking a few months to rest and reflect. But I'm not done building.
+
+#Startups #Founders #Entrepreneurship #LessonsLearned
+=====END=====
+=====POST 06=====
+I passed the AWS Solutions Architect Associate exam! ☁️
+
+The first time I took it, I failed. I had watched a full video course, felt confident, and walked in thinking I was ready. I wasn't. The questions were long, scenario-based and full of options that all looked right.
+
+Here's what I changed the second time:
+
+- I stopped just watching videos and built things. I set up VPCs, load balancers and S3 lifecycle rules in my own free-tier account, and broke them on purpose.
+- I did practice exams in exam conditions, then spent more time on the review than on the test itself. For every wrong answer I wrote down why the right option was right.
+- I studied in short blocks, about an hour before my shift, instead of cramming on weekends.
+- I joined a small study group of four people from Manila who were also preparing. Explaining a topic out loud showed me exactly what I didn't understand.
+
+If you failed an exam recently: it's data, not a verdict. Adjust, and go again. 💪
+
+#AWS #CloudComputing #Certification #NeverGiveUp
+=====END=====
+=====POST 07=====
+Every job advert should include its salary range. Every single one.
+
+I've worked in HR for over fifteen years, and I've heard all the arguments against it. "It limits our ability to negotiate." "Our competitors will see what we pay." "We want to find the right person first, then talk money."
+
+None of them hold up.
+
+When a salary range is missing, candidates have to guess. Many spend hours on applications and several rounds of interviews only to find the role pays far less than they need. That wastes their time and ours.
+
+Hidden pay also makes inequality worse. The candidates who negotiate hardest, or who already know what the market pays, end up with more. Research has shown again and again that women and people from underrepresented groups are more likely to lose out in that process.
+
+And transparency works. Since we started publishing ranges on every advert, we've seen more applications from qualified candidates, fewer offers turned down over pay, and much more open conversations with our existing staff about how pay is set.
+
+Yes, it takes some work. You need a clear pay structure and you need to be able to explain it. But if you can't explain why a role pays what it does, that's a problem worth fixing anyway.
+
+Publish the range. Your candidates will thank you.
+
+#PayTransparency #HR #Recruitment #FutureOfWork
+=====END=====
+=====POST 08=====
+Ten years ago this week, I walked onto a medical-surgical floor at this hospital as a new nurse, terrified of getting something wrong.
+
+Today I'm a nurse manager on that same floor, and a lot has changed.
+
+We went from paper charts to electronic records, and from pagers to secure messaging on our phones. We lived through COVID, which changed how we think about staffing, infection control and looking after each other. We've seen patients arrive older and with more complex conditions than ever before.
+
+What hasn't changed is the people. The nurse who stays an hour late so a frightened patient isn't alone. The colleague who brings you coffee on a hard shift without being asked. The families who remember your name years later.
+
+I'm proud to have spent a decade here, and grateful to every nurse, doctor, PSW and housekeeper who has taught me something along the way.
+
+Here's to the next ten. 💙
+
+#Nursing #Healthcare #NurseLeadership #Toronto
+=====END=====
+=====POST 09=====
+Just got back from a week at a security conference in Las Vegas. Still recovering from the jet lag (and the casino air), but I wanted to share my three biggest takeaways while they're fresh.
+
+1. AI-driven phishing is already here, and it's good.
+Several talks showed phishing emails written by language models that were tailored to the target's role, writing style and recent LinkedIn activity. The usual red flags, like bad grammar and generic greetings, are disappearing. Training that tells people to "look for typos" is out of date. We need to focus on verifying requests through a second channel, especially anything involving payments or credentials.
+
+2. Zero trust is finally moving from slides to practice.
+The most useful sessions weren't about frameworks; they were about the messy work of getting there. Mapping every service account. Getting rid of standing admin access. Accepting that it's a multi-year journey and starting with your most critical systems instead of trying to do everything at once.
+
+3. Burnout in security operations is a security risk.
+This one stuck with me. Several speakers shared survey data showing that SOC analysts are exhausted by alert fatigue and on-call rotations. Tired analysts miss things. Investing in better tooling, sensible alert tuning and real time off isn't just kind, it makes us safer.
+
+Curious whether others who attended came away with the same impressions. What stood out to you?
+
+#Cybersecurity #ZeroTrust #Phishing #SOC #InfoSec
+=====END=====
+=====POST 10=====
+Today we launched offline mode for our learning app. 📚📶
+
+For many of our students in rural areas, internet access is patchy at best. A lesson that buffers for two minutes, or a quiz that won't submit, is often the moment a student gives up for the day. We heard this again and again in our interviews with students and teachers across Indonesia and the Philippines.
+
+Now students can download whole courses, including videos, exercises and quizzes, when they have a connection, and keep learning without one. Their progress syncs automatically the next time they're online.
+
+Getting here meant rethinking a lot of how the app worked, from how we compress video to how we handle conflicting progress data. Huge thanks to our engineering, design and research teams for sticking with a hard problem.
+
+Learning shouldn't depend on a good signal. This is one step toward that.
+
+#EdTech #ProductManagement #Education #DigitalInclusion
+=====END=====
+=====POST 11=====
+I need some advice from my network. 🤔
+
+I've spent six years as a mechanical engineer working on HVAC systems here in Dubai. Lately I've been spending more and more time on the data side of my projects, analysing energy use and building simple models to predict system loads, and I've realised it's the part of my job I enjoy most.
+
+I'm seriously considering moving into data science, and I'm stuck on one question:
+
+Should I take online courses and build a portfolio, or go back to university for a master's degree?
+
+If you've made a similar switch, or you hire data scientists, I'd really value your honest opinion. What actually made the difference for you?
+
+#DataScience #CareerChange #Engineering
+=====END=====
+=====POST 12=====
+This month, my first boss retires.
+
+When I joined her team as a junior accountant twelve years ago, I thought my job was to get the numbers right. She taught me it was to understand them.
+
+Her favourite phrase was "ask the second question." The first question is what the number is. The second is why. Why did expenses jump in March? Why does this supplier always invoice late? Why does this reconciliation balance perfectly when nothing else this month has?
+
+That habit has saved me more times than I can count. It's caught errors, uncovered fraud once, and more often than not, revealed a simple process problem that nobody had noticed because nobody had asked.
+
+She was demanding, but never unkind. She returned my reports covered in red ink and then sat with me for an hour to explain every comment. She made sure junior staff were in the room for important meetings. And she never took credit for work that wasn't hers.
+
+Mrs. Wanjiru, thank you. So much of the accountant I am today comes from you. I hope your retirement is full of rest, travel and time with your grandchildren, and that someone finally lets you ask a few questions without a balance sheet involved. 💐
+
+#Accounting #Mentorship #Leadership #Gratitude
+=====END=====
+=====POST 13=====
+I just released my first open-source project: a free tool to help freelancers keep track of their invoices. 🧾
+
+As a freelance frontend developer, I was managing my invoices in a messy spreadsheet. I'd forget which clients had paid, miss follow-ups, and spend the end of every month trying to work out what I was actually owed.
+
+So I built something simple. You can create invoices, track their status (sent, paid, overdue), get reminders when a payment is late, and see a monthly summary of your income. Everything runs in the browser and your data stays on your device.
+
+It's completely free and open source, and I'd love feedback from people who try it. What's missing? What's confusing? What would make it useful for your workflow?
+
+Comment below or send me a message and I'll share it with you.
+
+#OpenSource #Freelancing #WebDevelopment #React
+=====END=====
+=====POST 14=====
+On Monday I go back to work after nine months of parental leave.
+
+I'll be honest: I'm nervous.
+
+I'm worried I've forgotten how to do my job. Marketing moves quickly, and nine months feels like a long time. I'm worried about leaving our daughter at daycare, and about the first time she's sick and I have to choose between a meeting and picking her up. I'm worried I'll feel like I'm doing both jobs badly.
+
+But I'm also excited. I've missed my team, I've missed solving problems that don't involve nappies, and I've missed being "Hannah" and not just "Mum" for a few hours a day.
+
+I want to say thank you to my employer for letting me ease back in gradually. Starting with three days a week for the first two months is going to make a real difference, both for me and for our family. Policies like this are how companies keep parents, especially mothers, from quietly leaving the workforce.
+
+To any parent going through the same thing: you've got this. And so do I (I think). 💛
+
+#ParentalLeave #WorkingParents #ReturnToWork #Marketing
+=====END=====
+=====POST 15=====
+I review hundreds of CVs from fresh graduates every month. Here are the five mistakes I see most often, and they're all easy to fix. 👇
+
+1. Listing duties instead of results
+"Worked on a college project on machine learning" tells me nothing. "Built a model that predicted crop yields with 87% accuracy using 5 years of district data" tells me what you can do.
+
+2. A generic objective statement
+"Seeking a challenging role in a reputed organisation" appears on almost every CV I see. Remove it, or replace it with two lines about what you're good at and what you're looking for.
+
+3. Making it too long
+As a fresh graduate, one page is enough. I spend less than a minute on a first read. Make it count.
+
+4. Skills you can't back up
+If you list Python, Tableau, SQL and Java, be ready to talk about each in an interview. Recruiters notice when a skill appears on paper and disappears in conversation.
+
+5. Typos and inconsistent formatting
+It sounds small, but it signals carelessness. Read your CV out loud, or ask a friend to check it.
+
+Fix these five and you'll already be ahead of most applicants.
+
+Freshers, what questions do you have about your CV? Ask in the comments. 👇
+
+#Recruitment #CareerAdvice #Freshers #CVTips #Pune
+=====END=====
+=====POST 16=====
+The recent port strike is a reminder of how fragile European supply chains still are.
+
+Over the past two weeks, container ships have been waiting at anchor outside the port, and the backlog has spread through the network. Rerouting through Antwerp and Hamburg helped at first, but those ports are now congested too. Some shippers we work with are seeing delays of 10 to 14 days on containers that would normally clear in two.
+
+What does this mean for European retailers?
+
+In the short term, expect gaps on shelves, especially for fast-moving goods with little safety stock. Retailers who planned their seasonal inventory tightly will feel it most.
+
+Costs will also rise. Demurrage, detention fees and air freight for urgent items add up quickly, and some of that will eventually reach consumers.
+
+In the longer term, I think this will speed up a trend we were already seeing: more diversified port strategies, more nearshoring, and more inventory buffer for critical products, even though that ties up working capital.
+
+Resilience costs money. Disruption, it turns out, costs more.
+
+How is your business handling the delays?
+
+#SupplyChain #Logistics #Shipping #Retail #Rotterdam
+=====END=====
+=====POST 17=====
+Last weekend my sales team swapped CRM dashboards for hard hats. 🔨
+
+We spent two days volunteering with a charity that builds homes for families in need here in Chicago. Somewhere between framing walls and carrying drywall, I noticed my team using exactly the same skills that make them great at sales.
+
+They listened before acting. Nobody started hammering until the site lead explained the plan, and the best questions came from the people who asked the most.
+
+They handled objections. When a wall section didn't fit, there was no blame, just "OK, what's our next option?"
+
+They built trust fast. By Sunday afternoon, people who had never met were finishing each other's tasks.
+
+And they celebrated the close. Seeing the family walk through the door they helped build beat any quarterly target.
+
+Proud of this team, on the job site and off it.
+
+#Sales #Leadership #Volunteering #TeamBuilding
+=====END=====
+=====POST 18=====
+I spent part of my holiday reading "Never Split the Difference" by Chris Voss, a former FBI hostage negotiator. I expected some interesting stories. I didn't expect it to change how I approach almost every conversation at work.
+
+Three ideas I'm taking back with me:
+
+1. Tactical empathy
+Negotiation isn't about winning an argument. It's about understanding the other side so well that you can say their perspective out loud better than they can. People relax when they feel understood, and that's when real progress happens.
+
+2. Aim for "that's right", not "you're right"
+"You're right" is often what people say to end a conversation. "That's right" means they genuinely feel heard. As a founder pitching investors and hiring people, I've realised how often I've confused the two.
+
+3. Use calibrated questions
+Questions that start with "how" or "what" invite the other person to solve the problem with you. "How am I supposed to do that?" is far more powerful than a flat "no".
+
+If you negotiate for a living, or just want to have better hard conversations, I'd recommend it.
+
+What's the best book you've read this year?
+
+#Negotiation #Leadership #Startups #BookRecommendation
+=====END=====
+=====POST 19=====
+Six months ago, unplanned downtime was one of the biggest problems on our production lines. Today it's 22% lower. 🏭
+
+This didn't come from one big project. It came from many small changes made by people on the shop floor:
+
+- Operators logging every stop, even the short ones, so we could finally see the patterns
+- Our maintenance team moving from fixing breakdowns to scheduled checks on the machines that failed most often
+- Shift leads holding a ten-minute review at every handover
+
+To my team in Suzhou: thank you. You did the hard, unglamorous work every day, and the results are yours.
+
+Now let's see if we can reach 30%. 💪
+
+#Manufacturing #Operations #ContinuousImprovement #Teamwork
+=====END=====
+=====POST 20=====
+After eleven years of teaching high-school English, I started my first job as an instructional designer this week.
+
+A year ago I wasn't sure this was possible. I loved my students, but I was exhausted, and I couldn't see myself doing the same job for another twenty years. I kept wondering whether the skills I'd built in the classroom would mean anything outside it.
+
+It turns out they mean a lot.
+
+Writing a good lesson plan is a lot like designing a good course. You start with what the learner needs to be able to do, work backwards, and check along the way whether it's working. Managing thirty teenagers on a Friday afternoon also turns out to be decent preparation for working with stakeholders.
+
+The year of retraining wasn't easy. I took courses in learning design and e-learning tools in the evenings, built a portfolio by redesigning some of my old units as online modules, and had a lot of coffee chats with people who had made the same move. Many of them were former teachers who were very generous with their time.
+
+To any teacher thinking about a change: your skills transfer more than you think. It's not easy, and it takes time, but it's possible.
+
+And to my former students, if any of you are reading this: I still think you should read the book before watching the movie. 📚
+
+#InstructionalDesign #TeacherTransition #CareerChange #Elearning #Denver
+=====END=====
+=====POST 21=====
+How should an early-stage B2B SaaS company set its prices? 💰
+
+It's one of the hardest decisions founders make, and most of us (myself included) get it wrong the first time.
+
+Next Thursday I'm hosting a free one-hour webinar on pricing for early-stage B2B SaaS. We'll cover:
+
+- How to choose your value metric
+- When to charge more (usually sooner than you think)
+- How to run pricing experiments without losing customers
+
+There'll be time for live Q&A at the end.
+
+Comment "pricing" or send me a message and I'll send you the registration details.
+
+#SaaS #Startups #Pricing #B2B #Founders
+=====END=====
+=====POST 22=====
+Forty rejections. One offer.
+
+When I finished my MBA in Milan last year, I thought the hard part was over. I had good grades, internship experience and a clear goal: management consulting.
+
+Then the rejections started. Some came after the first interview. Some came after case rounds I thought I'd nailed. Some never came at all; I just never heard back. By rejection number twenty, I was starting to wonder whether I'd made a huge mistake.
+
+A few things kept me going:
+
+My friends from the programme. We had a group chat where we shared every rejection, and every small win. Knowing I wasn't the only one made it so much easier to keep going.
+
+Treating each "no" as feedback. After every failed case interview, I wrote down what went wrong. Usually it was the same thing: I jumped to the answer before structuring the problem. Eventually I fixed it.
+
+Keeping a routine. I applied in the mornings, practised cases in the afternoons and went for a walk every evening, no matter what. It stopped the search from taking over my whole life.
+
+And my family, who never once asked "so, any news?" at dinner.
+
+Last month I accepted an offer at a consulting firm here in Milan. I start in January.
+
+If you're in the middle of a long job search right now: the number of rejections says very little about you. Keep going. Your yes is out there. 💪
+
+#JobSearch #MBA #Consulting #Resilience #Milan
+=====END=====
+=====POST 23=====
+I keep hearing that AI will replace junior analysts. I don't think it will. But it will completely change what we judge them on.
+
+When I started in consulting, a big part of my first two years was building models, cleaning data, formatting slides and summarising research. That work was valuable, but it was also how we learned. Doing it badly, getting corrected and doing it again taught us how a business actually works.
+
+AI tools can now do much of that work in minutes. A decent first draft of a market sizing, a summary of fifty interview transcripts, a clean chart from a messy spreadsheet. If a junior analyst's value is measured by how fast they can produce those things, then yes, that value is shrinking.
+
+But clients don't pay for slides. They pay for judgement. And judgement still has to be learned.
+
+So here's what I think junior analysts will be judged on instead:
+
+- Asking the right question before anyone opens a tool
+- Spotting when an AI output is confidently wrong, and knowing why
+- Turning analysis into a clear recommendation a client can act on
+- Building trust with the client team, which no tool can do for them
+
+This puts a new responsibility on firms like ours. If juniors no longer learn through the repetitive work, we have to teach judgement deliberately, through more feedback, more client exposure and more chances to make decisions early.
+
+The analysts who thrive won't be the fastest at building a deck. They'll be the best at deciding what the deck should say.
+
+#Consulting #AI #FutureOfWork #CareerDevelopment
+=====END=====
+=====POST 24=====
+One of my favourite client stories this year, and a reminder that small changes can make a big difference. 📈
+
+One of our clients is a small retailer selling homeware online and from two shops. They had loyal customers, but very few of them came back to buy a second time.
+
+When we looked at their follow-up process, the problem was clear. Every customer received the same generic "Thanks for your order!" email, followed by weekly discount emails that most people ignored.
+
+Together, we changed three things:
+
+1. A personal follow-up a week after delivery, asking how the product was working out, with care tips for what they had bought.
+2. Reminders based on what the customer actually purchased, such as candle refills about six weeks after a candle order.
+3. Fewer emails overall. They went from weekly promotions to two well-timed messages a month.
+
+Six months later, their repeat order rate has doubled.
+
+No new software. No big budget. Just paying attention to what customers actually needed after they bought.
+
+Customer success isn't only about the product. Sometimes it's about helping clients use what they already have more thoughtfully.
+
+#CustomerSuccess #CRM #Retail #SmallBusiness #CustomerExperience
+=====END=====
+=====POST 25=====
+Last Sunday I ran my first marathon. 🏃‍♂️
+
+A year ago, I couldn't have imagined writing that sentence. I was deep in burnout: working late every night, constantly on Slack, sleeping badly, and feeling like I was failing at everything even though I was working all the time.
+
+I started running because my doctor suggested I needed something that wasn't a screen. At first I could barely manage two kilometres. But slowly, running taught me things I've since brought back to my work as a software engineer.
+
+Consistency beats intensity. You don't get ready for a marathon with one heroic week. You get there with many ordinary runs. The same is true of codebases and careers.
+
+Rest is part of the training. My running got better when I took rest days seriously. My work got better when I stopped checking messages at 11pm.
+
+Pace yourself early. In a marathon, going out too fast at kilometre 5 ruins kilometre 35. I used to treat every sprint at work as if it were the last.
+
+Measure what matters. I tracked my runs carefully, and I've started doing the same with my energy: noticing which meetings, tasks and habits drain me.
+
+I'm not "cured", and I still have hard weeks. But I'm a healthier engineer and a happier person than I was a year ago.
+
+To anyone running on empty right now: please take care of yourself. The work will still be there. 💙
+
+#Burnout #MentalHealth #Running #SoftwareEngineering #Marathon
+=====END=====

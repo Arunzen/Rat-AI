@@ -1,0 +1,486 @@
+model: ChatGPT, free tier (OpenAI)
+date: 2026-12-08
+note: pasted by the first author from the assistant's own chat; the next line is the author's label for that chat
+Chatgpt…free tier. Time 4:51 Date: 12/08/2026
+
+=====POST 01=====
+Three years ago, I joined this company as a Data Analyst. Today, I'm excited to share that I've been promoted to Senior Data Analyst!
+This milestone means a lot to me, not just because of the new title, but because of everything I've learned along the way.
+From working on challenging datasets to collaborating across teams and solving problems I hadn't encountered before, these three years have pushed me to grow both professionally and personally.
+A special thank you to Rohit, my manager, for his constant guidance, trust, and encouragement. Having someone who challenges you while supporting your growth makes a real difference.
+And to my team, thank you for making the journey so rewarding. I've learned something from each of you.
+Looking forward to taking on new challenges, greater responsibilities, and continuing to grow.
+Onwards and upwards!
+=====END=====
+=====POST 02=====
+Last week, I became part of the 15%.
+After two years at a fintech startup, my role was impacted by a company-wide reduction in workforce. It's never easy to see something you've invested so much time and energy into come to an end unexpectedly.
+But I'm choosing to look at this as a new chapter rather than just a setback.
+Over the past two years, I've had the opportunity to work on complex product challenges, collaborate with talented engineers and product teams, and build experiences that put users first.
+Some of the work I'm most proud of has been around building scalable design systems and conducting user research that actually influences product decisions.
+Now, I'm actively exploring Product Designer and UX Designer opportunities.
+I'm based in Austin, but open to remote opportunities as well.
+If your team is looking for someone who enjoys turning complicated problems into thoughtful, intuitive experiences, I'd love to connect.
+And if you know of any relevant opportunities, I'd genuinely appreciate an introduction or a share.
+Here's to new beginnings.
+=====END=====
+=====POST 03=====
+Three months ago, I started my first software engineering internship.
+Today, I've completed it, and I'm leaving with a lot more than just another experience to add to my CV.
+During my internship at a payments company in Lagos, I had the opportunity to build an internal dashboard using React.
+Before this experience, most of my development work happened in academic projects or personal experiments. Working on an actual product taught me what building software in a professional environment really looks like.
+A few things stood out to me:
+Writing code is only one part of software engineering. Understanding the problem you're solving is equally important.
+Clean code matters, especially when other developers need to understand, maintain, and build on your work.
+Debugging is a skill of its own. Not every problem has an obvious solution, and learning how to investigate one patiently makes a huge difference.
+Feedback is an opportunity to improve. Code reviews taught me to look beyond whether something simply works.
+I also learned how important communication and collaboration are when working with people who have different responsibilities and perspectives.
+A big thank you to my mentor, Daniel, and everyone on the engineering team for making this such a valuable experience.
+As a final-year computer science student, I'm even more excited about what lies ahead.
+Still learning. Still building. And definitely looking forward to the next challenge.
+=====END=====
+=====POST 04=====
+We're hiring! Two Backend Engineers wanted in Berlin.
+At our battery-recycling startup, we're working on technology that can make battery recycling more efficient and sustainable.
+As our engineering team grows, I'm looking for two backend engineers to join us.
+What we're looking for:
+• Strong experience with Python or Go.
+• Good understanding of backend architecture and API development.
+• An interest in building reliable, scalable systems.
+• Someone who enjoys solving practical engineering problems.
+A few details about the roles:
+📍 Location: Berlin, Germany
+🏢 Working model: Hybrid
+🌍 Visa sponsorship: Available
+You'll be joining a team working on a meaningful technical challenge in an industry that's becoming increasingly important.
+If you're interested, send me a direct message with a little about your experience.
+And if someone in your network might be a good fit, please share this post with them.
+Let's build something meaningful.
+=====END=====
+=====POST 05=====
+After 18 months, we've decided to shut down our meal-kit startup.
+This is not an easy post to write.
+When we started, we genuinely believed we were solving a problem worth solving. We wanted to make home cooking easier by bringing convenient, thoughtfully planned meals to people's doorsteps.
+We had early customers, a team that believed in the idea, and plenty of ambition.
+But ambition doesn't automatically make a business sustainable.
+Looking back, two mistakes stand out.
+First, our unit economics never worked.
+We underestimated how difficult it would be to make the numbers work across ingredient sourcing, packaging, logistics, and last-mile delivery.
+Every new customer brought revenue, but not enough contribution margin. We kept believing that more volume would eventually solve the problem. It didn't.
+Second, we scaled too quickly.
+We expanded operations before we had established a repeatable, profitable model. More customers meant more operational complexity, more costs, and more pressure on a business that hadn't yet figured out its fundamentals.
+We were so focused on growth that we didn't spend enough time questioning whether the growth itself was healthy.
+If I were starting again, I'd do three things differently:
+Validate unit economics much earlier. I'd rather serve 100 profitable customers than 1,000 customers at a loss.
+Grow slower. I'd establish operational consistency in one market before thinking about expansion.
+Listen more carefully to what the numbers are telling me, even when they contradict what I want to believe.
+I'm also incredibly grateful to the people who made these 18 months possible. Our small team, our customers, suppliers, and everyone who supported us along the way.
+A failed startup doesn't mean every decision was wrong or every lesson was wasted.
+I'm disappointed that we couldn't make this work. I won't pretend otherwise.
+But I'm walking away with a much clearer understanding of what building a business actually demands.
+The next time I build something, I'll bring these lessons with me.
+For anyone currently building a startup: growth is exciting, but sustainable growth is what keeps the lights on.
+=====END=====
+=====POST 06=====
+I finally passed the AWS Solutions Architect Associate exam!
+On my second attempt.
+I failed the first time, and honestly, it was frustrating. I had spent weeks studying, but my exam result made one thing clear: I wasn't preparing the right way.
+So I changed my approach.
+Here's what I did differently the second time:
+Focused on understanding, not memorising.
+Instead of remembering AWS services and their definitions, I started understanding when and why to use them.
+Practised more questions.
+I made timed practice exams a regular part of my preparation. More importantly, I reviewed every incorrect answer.
+Worked on weak areas.
+I kept a separate list of topics I struggled with, especially networking, security, and architecture decisions.
+Used hands-on practice.
+I spent more time exploring AWS services instead of relying entirely on videos.
+Learned to manage exam time.
+Knowing the concepts is one thing. Applying them under time pressure is another.
+My biggest takeaway?
+Failing an exam doesn't necessarily mean you aren't capable. Sometimes, it means your preparation strategy needs to change.
+To anyone preparing for AWS certifications: keep going. Learn from your mistakes and trust the process.
+=====END=====
+=====POST 07=====
+Why are we still hiding salaries in job advertisements?
+I believe every job advert should include a salary range. Not as an optional extra, but as a basic expectation.
+Here's why.
+It respects everyone's time.
+Candidates spend hours researching companies, tailoring CVs, preparing applications, and attending interviews. Compensation is one of the most important factors in deciding whether a role is suitable.
+Why make people go through several interview rounds just to discover that the salary doesn't match their expectations?
+It promotes pay equity.
+When salary ranges are transparent, employers are more accountable for how they compensate people. It becomes harder to justify inconsistent pay for people doing comparable work.
+It improves the quality of applications.
+Transparency helps attract candidates whose expectations align with the organisation's budget. That means more meaningful conversations from the beginning.
+It builds trust.
+A company that communicates openly about compensation sends a positive message about its culture.
+I understand that salary can depend on experience, skills, and location. That's precisely why ranges exist.
+A salary range doesn't mean every candidate receives the same offer. It simply establishes an honest starting point.
+As HR professionals, we often talk about improving the candidate experience.
+Perhaps one of the easiest places to start is by answering a very basic question:
+"What does this role pay?"
+Transparency shouldn't begin after the interview. It should begin with the job advert.
+=====END=====
+=====POST 08=====
+10 years. One hospital. Countless lessons.
+This month marks my tenth anniversary working at the same hospital in Toronto.
+When I first joined, I was focused on learning the clinical side of the job, understanding workflows, and becoming confident in my responsibilities.
+Today, as a Nurse Manager, I find myself thinking about something much bigger: how healthcare, and the people delivering it, have changed.
+Technology has transformed how we document, communicate, and coordinate patient care.
+Patient expectations have evolved. Teams have become more multidisciplinary. The conversations around mental health, staff wellbeing, and sustainable working conditions have become increasingly important.
+But one thing hasn't changed.
+At the heart of healthcare are people.
+The nurses who stay a little longer to support a colleague. The teams that come together during difficult shifts. The small moments of reassurance that make a difference to a patient and their family.
+I'm grateful to everyone I've worked alongside over these ten years.
+I've grown through challenges, learned from incredible colleagues, and had the privilege of supporting people during some of the most important moments of their lives.
+Ten years later, I still believe there's something special about this profession.
+And I'm still learning every day.
+=====END=====
+=====POST 09=====
+Just returned from a cybersecurity conference in Las Vegas, and I'm coming back with three conversations that I think deserve much more attention.
+Not just because of the technology involved, but because of what they mean for the people responsible for keeping organisations secure.
+Here are my three biggest takeaways.
+AI-driven phishing is becoming harder to recognise.
+Phishing emails are no longer necessarily full of grammatical mistakes or obvious warning signs.
+AI is making it easier to create convincing, personalised messages at scale. Security awareness training needs to evolve beyond teaching employees to spot suspicious spelling and generic greetings.
+We need to focus more on context, verification, and behaviour.
+Zero Trust needs to move beyond the presentation slides.
+Almost every organisation talks about Zero Trust. Far fewer have implemented it consistently.
+Identity verification, least-privilege access, continuous monitoring, and device security need to work together.
+Zero Trust isn't a product you purchase. It's an approach that requires continuous attention.
+Security operations teams are burning out.
+This was perhaps the most important conversation for me.
+Constant alerts, evolving threats, staffing shortages, and the pressure to respond immediately are taking a toll on security professionals.
+We spend considerable time discussing how to make security systems more resilient. We should spend the same amount of time thinking about the people operating them.
+Better automation matters. So does realistic workload management and building teams that can sustain the pace.
+My biggest takeaway from the conference?
+Cybersecurity isn't just about staying ahead of attackers. It's also about building systems and teams capable of dealing with what comes next.
+Technology matters. People matter just as much.
+=====END=====
+=====POST 10=====
+Today, I'm excited to share the launch of a feature we've been working on for our learning app: Offline Mode!
+This has been one of the most meaningful product initiatives I've been involved in at our edtech company in Singapore.
+The idea came from a simple observation.
+Not every student has access to a stable internet connection.
+For students in rural areas, unreliable connectivity can turn something as basic as accessing a lesson into a daily challenge.
+We wanted to make sure that learning didn't have to stop just because the internet did.
+With Offline Mode, students can now download learning materials in advance and access them without an active internet connection.
+Behind this feature were several important product considerations:
+• Making downloaded content easy to access.
+• Ensuring a smooth transition between online and offline experiences.
+• Managing content updates without unnecessary data usage.
+• Keeping the experience simple for students with different levels of digital familiarity.
+I'm grateful to the engineering, design, and content teams who worked together to bring this to life.
+A product feature might look small on a screen, but its impact can be much bigger in someone's everyday life.
+For us, this is another step towards making quality learning more accessible.
+Excited to see how students use it!
+=====END=====
+=====POST 11=====
+I've spent the last six years working as a Mechanical Engineer in the HVAC industry. Lately, I've been thinking seriously about making a career transition into Data Science.
+It's an exciting possibility, but also a slightly intimidating one.
+I enjoy working with numbers, understanding systems, and solving problems. The more I explore Data Science, the more I see opportunities to combine these interests in a completely different way.
+But I'm at a crossroads when it comes to learning.
+Should I:
+Start with online courses, build practical projects, and gradually develop the skills needed to transition?
+Pursue a Master's degree in Data Science to gain structured academic knowledge and a stronger foundation?
+I understand that both paths have their advantages, but I'd love to hear from people who have actually made this transition.
+If you've moved from engineering into Data Science, what worked for you?
+Would especially appreciate advice from hiring managers and professionals who have switched careers.
+Sometimes, the hardest part of a career change isn't deciding what you want to do. It's figuring out how to get there.
+=====END=====
+=====POST 12=====
+Some people teach you how to do your job. Others teach you how to think.
+This month, my first boss is retiring, and I've been reflecting on how much of my professional life has been shaped by one lesson he taught me early in my accounting career.
+"Always ask the second question."
+At the time, I didn't fully understand what he meant.
+If someone presented a number, I would check whether it was correct.
+He taught me to go one step further.
+Why is this number changing?
+What caused this expense to increase?
+What is the story behind this variance?
+Is the explanation actually supported by the data?
+He helped me understand that accounting isn't simply about recording what happened. It's about understanding why it happened.
+That one habit changed the way I approach almost every problem.
+Over the years, I've also learned from him the importance of being patient with people, taking responsibility for mistakes, and never confusing confidence with knowledge.
+He never made me feel embarrassed for asking questions. Instead, he made me realise that asking the right questions is often a sign of professional maturity.
+As he prepares for retirement, I want to say thank you.
+Thank you for giving me opportunities before I felt completely ready.
+Thank you for your patience when I made mistakes.
+And thank you for teaching me something that no textbook could have explained quite as effectively.
+I hope I can pass that lesson on to the people I work with.
+Congratulations on your retirement. You've made a difference that will continue long after your last working day.
+=====END=====
+=====POST 13=====
+I built something for freelancers, and I'm making it free.
+Over the past few months, I've been working on a small open-source tool to help freelancers track their invoices.
+If you're a freelancer, you probably know the routine:
+You finish a project, send an invoice, wait for payment, follow up, and sometimes realise you've forgotten to chase an outstanding amount.
+I wanted to make that process a little easier.
+The tool helps freelancers keep track of:
+• Invoices they've created.
+• Payments they've received.
+• Outstanding amounts.
+• Upcoming payment deadlines.
+It's a simple project, but one I hope will be genuinely useful.
+I've made it free and open-source because I believe practical tools shouldn't always come with another monthly subscription.
+Now comes the part where I need your help.
+If you're a freelancer, independent consultant, or someone who regularly manages invoices, I'd love for you to try it.
+I'm particularly interested in knowing:
+What works well?
+What's confusing?
+What feature would make you use it regularly?
+Honest feedback is more valuable to me than compliments.
+Building in public means being willing to improve based on what people actually need.
+Looking forward to hearing your thoughts!
+=====END=====
+=====POST 14=====
+After nine months away, I'm officially returning to work!
+As I prepare to step back into my role as a Marketing Manager in Sydney, I'm experiencing a combination of excitement, gratitude, and, if I'm being honest, a little nervousness.
+A lot can change in nine months.
+There are new campaigns to catch up on, conversations I've missed, projects that have moved forward, and probably a few new tools and processes I'll need to learn.
+But the biggest adjustment might not be professional at all.
+It's figuring out a new routine that balances being present at work and being present at home.
+I'm also conscious that returning to work doesn't mean instantly returning to the person I was nine months ago. My priorities have evolved, and I'm still finding my rhythm.
+One thing I'm particularly grateful for is my employer's approach to my return.
+They've given me the flexibility to gradually increase my responsibilities and working hours rather than expecting me to switch back to full speed immediately.
+That consideration makes a real difference.
+I'm looking forward to reconnecting with my colleagues, getting involved in new projects, and finding my confidence again.
+To other parents returning from leave: it's okay to feel excited and nervous at the same time.
+Here's to new routines, a little patience, and this next chapter.
+=====END=====
+=====POST 15=====
+I've reviewed hundreds of CVs from fresh graduates.
+And I've noticed that many talented candidates make the same five mistakes.
+If you're applying for your first job, here are five things worth checking before sending your next application.
+Using the same CV for every job.
+A CV should reflect the requirements of the role you're applying for. Read the job description and highlight the skills and experiences that are actually relevant.
+Listing skills without evidence.
+Writing "Python, communication, leadership, problem-solving" doesn't tell a recruiter much.
+Show where you used those skills. A college project, internship, competition, or volunteering experience can all demonstrate your abilities.
+Making the CV unnecessarily long.
+As a fresher, you don't need a three-page CV. Keep it concise and prioritise your strongest and most relevant experiences.
+Ignoring formatting and basic errors.
+Inconsistent fonts, poor alignment, spelling mistakes, and broken formatting can distract recruiters from your actual achievements.
+Proofread before applying.
+Writing vague project descriptions.
+Don't just write "Developed a website using React."
+Explain what you built, what problem it addressed, and what your contribution was.
+One more thing: Don't underestimate your college projects, internships, certifications, or extracurricular activities. They can demonstrate initiative when you have limited professional experience.
+Your CV doesn't need to make you look like an experienced professional.
+It needs to make recruiters understand your potential.
+Fresh graduates, save this before your next application!
+=====END=====
+=====POST 16=====
+The recent port strike has once again highlighted how vulnerable European supply chains can be to disruptions at critical transport hubs.
+For European retailers, shipping delays aren't simply a logistics problem. They have a direct impact on inventory, customer experience, and profitability.
+From a supply chain perspective, there are three immediate concerns worth discussing.
+Inventory shortages.
+When shipments are delayed, retailers risk running out of products, particularly those operating with lean inventory models and limited safety stock.
+Increased operational costs.
+Delays can lead to higher storage charges, rerouting expenses, additional handling costs, and pressure on already tight margins.
+Customer expectations.
+Retailers are increasingly expected to provide accurate delivery timelines. When supply chains become unpredictable, maintaining customer trust becomes more difficult.
+What makes this particularly challenging is that port disruptions rarely affect just one business. Their impact can spread across suppliers, distributors, logistics providers, and retailers.
+I believe this is another reminder that supply chain resilience needs to be treated as a strategic priority, not just an operational responsibility.
+Diversifying routes, improving shipment visibility, maintaining stronger supplier relationships, and planning for alternative scenarios can make a meaningful difference.
+Efficiency matters, but resilience matters just as much.
+Curious to hear how other supply chain professionals and European retailers are managing the current disruption.
+=====END=====
+=====POST 17=====
+This weekend, our sales team traded meeting rooms and laptops for construction tools.
+We spent two days volunteering with a charity that builds homes for families in need.
+It was a completely different environment from our usual workplace, but something interesting happened.
+I started noticing familiar sales skills showing up on the building site.
+Communication.
+A construction project requires everyone to understand what needs to happen and when. Just like in sales, unclear communication creates unnecessary problems.
+Teamwork.
+Nobody could complete the work alone. Everyone had a role, and the outcome depended on how well we worked together.
+Adaptability.
+Plans changed, unexpected challenges came up, and we had to find solutions quickly. Sound familiar?
+Trust.
+You have to rely on the person working alongside you. In sales, trust is the foundation of every successful client relationship. On a building site, it's just as important.
+But the biggest lesson was something much simpler.
+The best teams aren't defined by what they achieve individually. They're defined by what they can accomplish together.
+Proud of everyone who gave up their weekend to contribute.
+We went there to help build homes. We came back with a few lessons of our own.
+=====END=====
+=====POST 18=====
+I read a book on negotiation during my recent holiday, and I wish I'd picked it up earlier in my startup journey.
+The book was "Never Split the Difference" by Chris Voss.
+Written by a former FBI hostage negotiator, it offers a surprisingly practical perspective on handling difficult conversations.
+Three ideas particularly stayed with me.
+Listen to understand, not just to respond.
+We often enter negotiations thinking about what we're going to say next.
+Voss emphasises the importance of active listening and making the other person feel heard. Sometimes, understanding someone's concerns is more valuable than presenting another argument.
+Use tactical empathy.
+Understanding the other person's emotions and perspective doesn't mean agreeing with them.
+It means recognising what matters to them before trying to find common ground.
+I've been thinking about how useful this is in conversations with investors, employees, and potential partners.
+Ask better questions.
+Instead of immediately pushing for a solution, ask questions that encourage the other person to explain their position.
+Questions like "How am I supposed to do that?" can open up conversations that a simple yes or no might close.
+One thing I particularly liked about the book is that negotiation isn't presented as winning at someone else's expense.
+It's about understanding people, managing difficult conversations, and finding better outcomes.
+As a founder, I think that's a skill worth continuously developing.
+Adding this one to my recommended reading list.
+=====END=====
+=====POST 19=====
+Six months ago, we set ourselves a clear operational target: reduce unplanned production downtime.
+Today, I'm proud to share that our manufacturing team has achieved a 22% reduction.
+This didn't happen because of one big change.
+It came from several smaller improvements working together.
+Better preventive maintenance planning.
+Faster identification of recurring equipment issues.
+More consistent communication between shifts.
+Closer collaboration between production and maintenance teams.
+And, perhaps most importantly, a willingness to identify problems instead of simply working around them.
+As an Operations Lead, I know that production numbers often get the attention, but the people behind those numbers deserve just as much recognition.
+Every improvement came from someone noticing an issue, suggesting a solution, or taking ownership of a problem.
+A big thank you to everyone on the production, maintenance, and quality teams.
+A 22% reduction is a great milestone, but what makes me even happier is the culture of continuous improvement we've built along the way.
+Proud of this team. Let's keep improving.
+=====END=====
+=====POST 20=====
+A year ago, I made a decision that completely changed the direction of my career.
+After spending several years teaching high school students in Denver, I decided to move into instructional design.
+Today, I'm excited to share that I've started my first role as an Instructional Designer!
+The transition wasn't as straightforward as I initially imagined.
+I had to go back to learning.
+For almost a year, I spent time understanding instructional design principles, learning new tools, exploring learning management systems, and building a portfolio that demonstrated my abilities.
+Coming from a teaching background, I initially wondered whether my experience would translate into this new field.
+Over time, I realised that I wasn't starting from zero.
+Teaching had already taught me some of the most important skills:
+Understanding how different people learn.
+Breaking complicated concepts into manageable lessons.
+Designing activities that encourage participation.
+Assessing whether learning objectives are actually being achieved.
+The difference now is that I'm applying these skills in a new context, designing learning experiences beyond the traditional classroom.
+There have also been plenty of challenges.
+Learning new software, understanding corporate learning requirements, and getting comfortable with an entirely different professional environment took time.
+But I'm glad I gave myself the opportunity to try.
+To everyone considering a career transition, especially those coming from education, your previous experience may be more valuable than you realise.
+You don't necessarily have to abandon everything you've learned to begin again.
+Sometimes, you just need to apply it differently.
+I'm grateful to everyone who supported me during this transition, especially my former colleagues and the mentors who helped me navigate the learning process.
+Excited, slightly nervous, and ready to learn a lot more.
+Here's to the next chapter!
+=====END=====
+=====POST 21=====
+Are you building an early-stage B2B SaaS company and struggling with pricing?
+Pricing is one of the most important decisions for a SaaS startup, yet it's often one of the least researched.
+Too many founders simply look at competitors, pick a similar number, and hope it works.
+I'd like to help change that.
+I'm hosting a FREE webinar next Thursday on Pricing Strategies for Early-Stage B2B SaaS Companies.
+We'll discuss:
+• How to approach pricing before you have a large customer base.
+• Common pricing mistakes founders make.
+• Value-based vs. competitor-based pricing.
+• When and how to experiment with pricing models.
+• How to avoid underpricing your product.
+Whether you're preparing for your first paying customer or looking to refine your existing pricing strategy, this session is for you.
+If you're interested, drop a comment or send me a DM to register.
+Looking forward to seeing you there!
+=====END=====
+=====POST 22=====
+40 rejections before one company finally said yes.
+That's how my job search after completing my MBA ended.
+And honestly, there were moments when I started questioning myself.
+I had worked hard throughout my degree. I prepared for interviews, researched companies, customised applications, and tried to present the best version of myself every single time.
+But rejection kept coming.
+Sometimes it was an automated email.
+Sometimes it was a conversation that seemed promising until I received the final decision.
+And sometimes, there was no response at all.
+After a while, it's difficult not to take these things personally.
+I remember one particular evening in Milan when I received another rejection. I had spent days preparing for that interview, and the result felt especially disappointing.
+But I eventually realised three things.
+First, rejection is not always a reflection of your ability. Sometimes, another candidate is simply a better fit for that particular role.
+Second, preparation compounds. Every interview taught me something about communicating my experiences, answering difficult questions, and understanding what employers were looking for.
+Third, having a support system matters. Friends, family, and a few people who believed in me helped me keep going when my confidence was low.
+Eventually, after 40 rejections, I received an offer to join a consulting firm.
+Was it worth all the waiting? Absolutely.
+But I don't want to romanticise the process. Job searching can be exhausting, financially stressful, and emotionally draining.
+If you're currently facing rejection after rejection, I hope you remember that your career isn't defined by how quickly someone hires you.
+Keep learning. Keep applying. Ask for feedback when possible. And give yourself permission to take breaks.
+One opportunity can change your direction.
+Until then, don't let the silence make you question your worth.
+=====END=====
+=====POST 23=====
+AI will not replace junior analysts.
+But it will change what junior analysts are expected to be good at.
+I've been thinking about this quite a bit, particularly as AI tools become increasingly integrated into consulting workflows.
+Traditionally, a significant part of a junior analyst's work involves collecting data, cleaning spreadsheets, conducting research, preparing presentations, and summarising findings.
+Much of this work can now be accelerated by AI.
+And that's precisely where the conversation gets interesting.
+If an AI tool can produce a first draft of a market analysis in minutes, spending hours manually compiling the same information is no longer a competitive advantage.
+But does that mean the analyst becomes irrelevant?
+I don't think so.
+It means the value of an analyst shifts.
+Here are three capabilities I believe will matter increasingly:
+Asking better questions.
+AI can generate answers, but someone still needs to understand the business problem, identify the right questions, and determine what information actually matters.
+Evaluating outputs critically.
+An AI-generated analysis can sound convincing while containing incorrect assumptions, incomplete evidence, or flawed conclusions.
+The ability to challenge outputs and verify information becomes essential.
+Connecting information to business decisions.
+Collecting data is one thing. Understanding what it means for a client's strategy, operations, or financial performance is another.
+That requires context, judgement, and an understanding of how organisations work.
+I also think this creates an interesting responsibility for consulting firms.
+If we automate most entry-level tasks, we need to rethink how junior analysts develop their foundational skills.
+They still need opportunities to learn how to research, analyse, structure problems, and communicate findings.
+We cannot simply remove the learning process and expect people to emerge as better consultants.
+The real question isn't whether AI will replace junior analysts.
+It's whether organisations will adapt their training, expectations, and career development models quickly enough.
+AI will change the job.
+But the ability to think critically, exercise judgement, and understand people and businesses will remain incredibly valuable.
+=====END=====
+=====POST 24=====
+A small change in customer follow-ups helped one of our retail clients double its repeat orders.
+And interestingly, it wasn't a new marketing campaign or a bigger advertising budget.
+It was simply a better way of staying in touch with existing customers.
+The retailer was already getting new customers, but many weren't returning.
+When we looked at their customer follow-up process, we noticed something.
+Most communication happened around the initial purchase. After that, customers rarely heard from the business unless they reached out themselves.
+We worked together to rethink that approach.
+Instead of sending generic promotional messages, they started focusing on more relevant and timely communication.
+A few changes made a difference:
+Following up after purchases to understand the customer's experience.
+Reaching out with recommendations based on previous buying behaviour.
+Sending reminders when customers were likely to need a repeat purchase.
+Keeping communication personal rather than making every interaction feel like a sales pitch.
+Over time, the results were significant.
+The number of repeat orders doubled.
+What I found most interesting was that the retailer didn't need to acquire an entirely new audience to achieve this growth.
+They needed to build better relationships with the customers they already had.
+As someone working in Customer Success, this reinforces something I strongly believe:
+Customer relationships shouldn't end when a transaction is completed.
+Sometimes, the biggest growth opportunity isn't finding more customers.
+It's giving existing customers a better reason to come back.
+=====END=====
+=====POST 25=====
+A year ago, I was burnt out.
+Last weekend, I completed my first marathon.
+Somewhere between those two moments, I learned a few things that have changed how I approach both running and software engineering.
+When I was going through burnout, I had convinced myself that being productive meant constantly doing more.
+More hours. More tasks. More commitments.
+I rarely stopped to consider whether I was actually working well or simply working continuously.
+Running changed that perspective.
+Preparing for a marathon taught me three important lessons.
+Consistency beats intensity.
+You don't prepare for a marathon by running 42 kilometres on your first day.
+You build gradually. Small, consistent efforts eventually become something much bigger.
+I've started applying the same thinking to my work. Sustainable progress matters more than occasional bursts of extreme productivity.
+Rest is part of the process.
+Initially, I found it difficult to accept that taking a rest day was necessary.
+But recovery is what allows you to improve.
+The same applies to engineering. Working longer doesn't automatically mean producing better code or solving problems more effectively.
+Focus on the process, not just the finish line.
+A marathon is one long journey made up of thousands of individual steps.
+I've become more comfortable breaking large engineering challenges into smaller, manageable milestones rather than obsessing over the final outcome.
+Crossing the finish line was an incredible feeling.
+But what I'm even more grateful for is everything the journey taught me.
+I still enjoy building software. I still enjoy solving difficult problems.
+I just don't want my work to come at the expense of everything else that makes life meaningful.
+A year ago, I thought I needed to push harder.
+Today, I understand that sometimes the better decision is to slow down, recover, and keep moving.
+42.195 kilometres later, I'm glad I learned that lesson.
+=====END=====

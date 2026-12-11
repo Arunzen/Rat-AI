@@ -1,0 +1,182 @@
+note: posts 16-25 of sonnet-5.5.txt as pasted. They are second drafts of briefs 01-10, not answers to
+briefs 16-25, so they are kept here and not scored (e13 reads only data/fresh_frontier/*.txt)
+
+=====POST 16=====
+Some personal news: I've been promoted to Senior Data Analyst!
+
+When I joined three years ago, I could write a decent query but had very little idea how a shipment actually moved from a warehouse in Hoskote to a customer's door. I've learned a lot since, mostly from the people around me.
+
+Rohit, thank you for trusting me with problems before I felt ready for them, and for always asking "so what should we do about it?" when I showed up with just a chart.
+
+To my team: thank you for the code reviews, the patient explanations, the late fixes before Monday reports and the many rounds of filter coffee. This one has your fingerprints all over it.
+
+Looking forward to the next chapter. 🚚📊
+=====END=====
+=====POST 17=====
+Last week my role was eliminated when my company cut 15% of its staff. After two years there, it stings. I'm also grateful for the people I got to build with, and proud of what we shipped.
+
+So, I'm looking for my next product design or UX design role.
+
+Where I'm strongest:
+
+Design systems. I like turning a pile of one-off components into something designers and engineers actually trust and reuse.
+
+User research. I love the moment an interview overturns an assumption the whole team was sure about, ideally before we've built it.
+
+I'm based in Austin and open to remote work.
+
+If your team is hiring, or you know someone who is, I'd really appreciate a message or an introduction. Portfolio reviews, coffee chats and honest advice are welcome too.
+
+And to my former colleagues who were also affected: I'm happy to write recommendations. Just ask.
+
+#OpenToWork #ProductDesign #UXDesign
+=====END=====
+=====POST 18=====
+Three months ago, I started my software engineering internship at a payments company in Lagos. Last Friday, I wrapped it up. 🎓
+
+My main project was an internal dashboard in React that helps the operations team see failed and pending transactions in one place. Here's what it taught me:
+
+1. Talk to your users early. My first version had six charts. The team mostly wanted one searchable table that loaded fast.
+
+2. Loading, empty and error states are not extras. In payments, a blank screen can make someone think money has disappeared.
+
+3. Code review is a gift. My first pull request got 23 comments. I took it personally for about an hour, then realised I was getting free lessons.
+
+4. Ask for help sooner. I once spent two days on a re-rendering bug that my mentor, Tunde, helped me solve in twenty minutes.
+
+Thank you, Tunde and the whole engineering team, for treating my questions as worth answering.
+
+Now it's back to school for my final year. I'll be looking for graduate software engineering roles, and I'd love to connect with teams building thoughtful products.
+
+#SoftwareEngineering #ReactJS #Internship
+=====END=====
+=====POST 19=====
+I'm hiring two backend engineers to join my team in Berlin! 🔋♻️
+
+We recycle batteries, and our software tracks what comes in, what's inside it and how much material we recover. Good backend work here has a very physical result.
+
+What we're looking for:
+• Solid experience with Python and/or Go
+• Comfort designing APIs and data pipelines
+• Curiosity about hardware, chemistry and messy real-world data
+
+What you should know:
+• Hybrid role, Berlin
+• We sponsor visas
+• Small team, real ownership
+
+If this sounds like you, send me a message with a few lines about something you've built. No polished cover letter needed.
+
+Not for you? Please share it. Your repost might reach exactly the right person.
+
+#Hiring #BackendEngineering #Python #Golang #BerlinJobs
+=====END=====
+=====POST 20=====
+After 18 months, I've shut down my meal-kit startup.
+
+I've rewritten this post several times, because the early drafts made it sound like bad luck. It wasn't. Here is what went wrong.
+
+The unit economics never worked. Once we added up ingredients, packaging, chilled delivery, discounts and waste, we were losing money on most boxes. I told myself volume would fix it. Volume helped a little with purchasing and did almost nothing for the rest. Many customers joined on a discount and left when it ended.
+
+Then we scaled too fast. We expanded from Madrid to Valencia and Barcelona before we had made one city profitable. We hired ahead of demand and took on more kitchen space. Every problem we hadn't solved was now happening in three places, and costing three times as much.
+
+The hardest part was telling the team. They did excellent work, and the decisions that sank us were mine.
+
+What I would do differently next time:
+
+1. Know the real margin on a single order from the first month, with every cost included.
+2. Treat discounted customers as a test, not as traction.
+3. Set clear conditions for expansion, such as retention and contribution margin, and refuse to move until we meet them.
+4. Ask for bad news. I had advisors and colleagues with doubts, and I was better at reassuring them than listening.
+
+To our customers, investors and especially the team: thank you for believing in it. I'm sorry it didn't last.
+
+I'm taking a little time before whatever comes next. If you're building something where the margins keep you up at night, I'm happy to compare notes. And if you're hiring, I know some wonderful people.
+=====END=====
+=====POST 21=====
+I failed the AWS Solutions Architect Associate exam the first time. Last week, I passed it. ✅
+
+The first time, I watched videos at 1.5x speed, took neat notes and felt ready. I could recognise services, but I couldn't choose between them.
+
+Here's what I changed:
+
+1. Started with my score report and worked on my weakest areas first, especially networking and resilient design.
+2. Built things in the free tier. Setting up a VPC and breaking it taught me more than any slide.
+3. Did timed practice exams and reviewed every answer, including the ones I got right by guessing.
+4. Kept a "why not" notebook: why each wrong option was wrong.
+5. Studied one hour before my support shift, when my brain was still fresh.
+
+If you've just failed, give yourself a day to be annoyed. Then open that score report. It's a better study guide than you think.
+
+#AWS #CloudComputing #ITSupport
+=====END=====
+=====POST 22=====
+Every job advert should include its salary range. No "competitive". No "depending on experience" with nothing attached.
+
+I've worked in HR long enough to have heard the objections.
+
+"We'll lose negotiating room." A range still leaves room. What it removes is the chance to pay someone less because they guessed low.
+
+"Current employees will see it and be upset." If an advertised range would upset your team, the problem is your pay structure, and hiding the number won't fix it.
+
+"Competitors will know what we pay." Many of them already have a good idea, from recruiters and from candidates.
+
+Now consider what secrecy costs. Candidates spend hours on applications and interviews for roles they could never afford to accept. Hiring managers reach offer stage and discover a gap that was there from day one. And pay gaps grow quietly when salaries are anchored to what someone earned before.
+
+Publishing a range forces useful work: deciding what a role is worth before you meet the person, and being able to explain why.
+
+One condition: make it a real range. "£30,000 to £90,000" tells nobody anything.
+
+If you hire people, try it on your next advert. If you can't name a range, you may not be ready to hire for the role.
+
+#PayTransparency #Hiring #HR
+=====END=====
+=====POST 23=====
+Ten years ago this month, I walked into this hospital with a new badge, stiff shoes and a lot of nerves.
+
+So much has changed. We chart differently. We talk far more openly about staff mental health than we used to. A global pandemic taught us things about each other that I'm still processing. Many patients arrive with more complex needs, and families rightly expect to be part of the conversation.
+
+My job has changed too. I used to measure a good shift by what I got done. Now I measure it by whether my nurses had what they needed, took their breaks and felt safe speaking up.
+
+What hasn't changed: the quiet kindness at 3 a.m. The colleague who notices you're struggling before you say anything.
+
+To everyone who has worked beside me, taught me or covered for me: thank you. You're why I stayed.
+
+#Nursing #HealthcareLeadership
+=====END=====
+=====POST 24=====
+Back from a security conference in Las Vegas with tired feet, too many stickers and three things I keep thinking about.
+
+1. AI-driven phishing has changed the advice.
+"Look for bad grammar" is finished. Lures can now be fluent, personalised and produced at scale, and voice cloning adds another layer. Training still matters, but we should lean harder on phishing-resistant MFA and on verification steps for payments and access requests that don't depend on someone spotting a fake.
+
+2. Zero trust is a long series of unglamorous jobs.
+The most useful talks skipped the architecture posters and covered the real work: knowing what assets you have, cleaning up stale accounts, tightening service permissions, segmenting one network at a time. The advice I liked best was to pick one critical application, do it properly, then repeat.
+
+3. Burnout in security operations is a security risk.
+An analyst facing hundreds of alerts at the end of a night shift will miss things. That's not a character flaw. Tune noisy detections, automate repetitive triage, protect time off and give people work that lets them grow.
+
+The third one hit closest to home. We spend a lot on tools and far less on the people reading what those tools produce.
+
+What is your team doing about alert fatigue? I'd like to hear what has actually worked.
+
+#CyberSecurity #ZeroTrust #SecOps
+=====END=====
+=====POST 25=====
+Today we launched offline mode in our learning app. 📚
+
+This one matters to me. For many students, especially in rural areas, the internet comes and goes. A lesson that freezes halfway or a quiz that loses your answers can be enough to make you give up for the night.
+
+Now students can:
+• Download lessons when they have a connection
+• Study and take quizzes without one
+• Have their progress sync automatically when they're back online
+
+It sounds simple. It wasn't. We had to keep downloads small enough for older phones and limited data plans, and make sure no one's work disappeared during syncing.
+
+Huge thanks to our engineers, designers and content team, and to the teachers and students who tested early builds and told us bluntly what didn't work.
+
+If you teach or learn somewhere with patchy internet, please try it and tell me where it still falls short.
+
+#EdTech #ProductLaunch
+=====END=====

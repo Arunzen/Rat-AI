@@ -1,0 +1,109 @@
+{
+  "hits": {
+    "fused_gate": {
+      "ChatGPT": [
+        3,
+        12
+      ],
+      "Claude": [
+        0,
+        14
+      ],
+      "Gemini": [
+        0,
+        14
+      ],
+      "Grok": [
+        0,
+        12
+      ]
+    },
+    "fused": {
+      "ChatGPT": [
+        6,
+        12
+      ],
+      "Claude": [
+        0,
+        14
+      ],
+      "Gemini": [
+        0,
+        14
+      ],
+      "Grok": [
+        1,
+        12
+      ]
+    },
+    "style_weighted": {
+      "ChatGPT": [
+        10,
+        12
+      ],
+      "Claude": [
+        0,
+        14
+      ],
+      "Gemini": [
+        1,
+        14
+      ],
+      "Grok": [
+        2,
+        12
+      ]
+    },
+    "style_only": {
+      "ChatGPT": [
+        9,
+        12
+      ],
+      "Claude": [
+        3,
+        14
+      ],
+      "Gemini": [
+        3,
+        14
+      ],
+      "Grok": [
+        4,
+        12
+      ]
+    }
+  },
+  "linkedin_human_fpr": {
+    "fused_gate": 0.01,
+    "fused": 0.017,
+    "style_weighted": 0.038,
+    "style_only": 0.056
+  },
+  "folds": {
+    "ChatGPT": {
+      "chosen": "style_only",
+      "held_out_hits": 9,
+      "held_out_n": 12
+    },
+    "Claude": {
+      "chosen": "style_only",
+      "held_out_hits": 3,
+      "held_out_n": 14
+    },
+    "Gemini": {
+      "chosen": "style_only",
+      "held_out_hits": 3,
+      "held_out_n": 14
+    },
+    "Grok": {
+      "chosen": "style_only",
+      "held_out_hits": 4,
+      "held_out_n": 12
+    }
+  },
+  "final_variant": "style_only",
+  "logo_recall": {
+    "hits": 19,
+    "n": 52
+  }
+}

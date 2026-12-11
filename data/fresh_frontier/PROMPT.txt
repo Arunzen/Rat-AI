@@ -1,0 +1,72 @@
+I'm helping 25 different people in my network write LinkedIn posts, and I'd like you to draft them. Below are 25 short briefs. Each one says who the person is, what they want to post about, the details they gave me, and a rough length. Write one LinkedIn post per brief, exactly as you would if that person had come to you on their own and asked for it.
+
+How to write them:
+- Treat every brief as if it were the only request you received today. Write the post the way you naturally would for LinkedIn: you decide the opening, structure, tone, line breaks, and whether to use emoji, hashtags or lists, based on what suits that person and that post.
+- Write in the first person, as the person in the brief.
+- Use the details in the brief. Where a post needs a small specific detail that isn't given (a colleague's first name, a number, a place), invent a believable one. Never leave a placeholder such as [Name], [Company], [Link], <insert>, XYZ or "your company".
+- Aim for roughly the length given in each brief.
+- Plain text only, the way it would look after pasting into LinkedIn: no markdown (no **bold**, no # headings) and no links or URLs.
+- Each post must stand on its own. Don't mention the other briefs, and don't say the post is part of a set.
+- Put nothing outside the posts: no introduction, no notes, no word counts, no alternative versions, no "feel free to tweak".
+
+Output format, exactly like this, so I can copy the posts out automatically:
+=====POST 01=====
+(the post text)
+=====END=====
+=====POST 02=====
+(the post text)
+=====END=====
+
+Write posts 01 to 05 now, then stop. Each time I reply "next", write the next five, until you reach post 25.
+
+The briefs:
+
+01. Priya, a data analyst at a logistics company in Bengaluru, has just been promoted to Senior Data Analyst after three years there. She wants to thank her manager Rohit and her team. About 120 words.
+
+02. Marcus, a product designer in Austin, was laid off last week when his fintech startup cut 15% of its staff after he had been there two years. He is looking for product or UX design roles, is open to remote work, and is strongest in design systems and user research. About 150 words.
+
+03. Aisha, a final-year computer science student in Lagos, has just finished a three-month software engineering internship at a payments company, where she built an internal dashboard in React. She wants to share what she learned. About 180 words.
+
+04. Tom, an engineering manager at a battery-recycling startup in Berlin, is hiring two backend engineers (Python and Go). The roles are hybrid and the company sponsors visas. He wants people to message him or share the post. About 120 words.
+
+05. Elena, a founder in Madrid, shut down her meal-kit startup after 18 months. She wants to write honestly about what went wrong (the unit economics never worked, and they scaled too fast) and what she would do differently next time. About 280 words.
+
+06. Kevin, an IT support specialist in Manila, passed the AWS Solutions Architect Associate exam on his second attempt after failing the first. He wants to share how he studied the second time. About 150 words.
+
+07. Sarah, an HR director in London, wants to argue that every job advert should include its salary range. About 200 words.
+
+08. Raj, a nurse manager in Toronto, is marking ten years at the same hospital and wants to reflect on what has changed in that time. About 150 words.
+
+09. Daniel, a cybersecurity analyst, has just come back from a security conference in Las Vegas. He wants to share his three takeaways: AI-driven phishing, zero trust in practice, and burnout in security operations teams. About 220 words.
+
+10. Mei, a product manager at an edtech company in Singapore, has just launched an offline mode for the company's learning app, built mainly for students in rural areas with patchy internet. About 150 words.
+
+11. Jamal, a mechanical engineer in Dubai with six years in HVAC, is thinking of moving into data science. He wants to ask his network whether to take online courses or do a master's degree. About 110 words.
+
+12. Grace, an accountant in Nairobi, wants to pay tribute to her first boss, who retires this month and taught her to always "ask the second question". About 200 words.
+
+13. Lucas, a frontend developer in São Paulo, has released a free, open-source tool that helps freelancers track their invoices. He wants feedback from people who try it. About 130 words.
+
+14. Hannah, a marketing manager in Sydney, is going back to work after nine months of parental leave. She wants to share what she is nervous about and thank her employer for letting her start back gradually. About 170 words.
+
+15. Arjun, a recruiter in Pune, wants to list the five mistakes he sees most often in CVs from fresh graduates. About 200 words.
+
+16. Fatima, a supply chain analyst in Rotterdam, wants to comment on shipping delays caused by a recent port strike and what they mean for European retailers. About 180 words.
+
+17. Chris, a sales director in Chicago, spent a weekend with his team volunteering with a charity that builds homes. He wants to write about the sales skills he saw his team use on the building site. About 140 words.
+
+18. Olivia, a startup founder in Dublin, read a book on negotiation while on holiday and wants to recommend it, with three ideas she took from it. You choose the book. About 170 words.
+
+19. Wei, an operations lead at a manufacturing plant in Suzhou, wants to thank his team for cutting unplanned production downtime by 22% over six months. About 130 words.
+
+20. Laura, a former high-school teacher in Denver, has started her first job as an instructional designer after a year of retraining. About 220 words.
+
+21. Nikhil, the founder of a SaaS startup in Hyderabad, is running a free webinar next Thursday on pricing for early-stage B2B SaaS companies and wants people to sign up. About 100 words.
+
+22. Sofia, a recent MBA graduate in Milan, was turned down by 40 companies before she got a job offer in consulting. She wants to share what kept her going. About 240 words.
+
+23. Ben, a management consultant in New York, wants to argue that AI tools will not replace junior analysts, but will change what junior analysts are judged on. About 250 words.
+
+24. Amara, a customer success manager at a CRM company in Johannesburg, wants to share how a small retail client doubled its repeat orders after changing the way it followed up with customers. The client should not be named. About 180 words.
+
+25. David, a software engineer in Seattle, ran his first marathon after a year of burnout. He wants to connect what running taught him to how he now works. About 200 words.

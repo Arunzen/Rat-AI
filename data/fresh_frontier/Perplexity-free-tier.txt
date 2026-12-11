@@ -1,0 +1,177 @@
+model: Perplexity, free tier (Perplexity AI)
+date: 2026-12-08
+note: pasted by the first author from the assistant's own chat; the next line is the author's label for that chat; the pasted prompt was removed (same as PROMPT.txt). Only posts 01-10 were returned
+Perplexity free tier…time -7:10 date - 8/12/2026
+
+=====POST 01=====
+I'm excited to share that I've been promoted to Senior Data Analyst.
+
+Three years ago I joined this logistics team in Bengaluru, knowing how to write queries but not much about how a warehouse, a route, or a delayed shipment turns into a number. That changed because of the people around me.
+
+Rohit, thank you for being the kind of manager who asks "what decision will this help someone make?" before asking for a dashboard. You gave me room to take on messy problems, and you were honest when my work wasn't good enough yet. That mattered more than any praise.
+
+To my teammates: thank you for the patient explanations, the late-evening debugging sessions, and the chai breaks where the best ideas showed up.
+
+I'm looking forward to taking on more ownership and helping our newer analysts grow the way you helped me.
+
+On to the next chapter.
+=====END=====
+=====POST 02=====
+Last week, my fintech startup cut 15% of its staff, and I was one of the people affected. After two years there, it still stings.
+
+I'm sharing this because I'd rather be open than quiet, and because I know the best opportunities often come through people.
+
+I'm a product designer based in Austin, and I'm looking for product design or UX design roles. I'm open to remote work.
+
+Where I'm strongest:
+
+- Design systems: building and maintaining component libraries that help engineers and designers move faster together
+- User research: running interviews and usability tests, then turning what I learn into clear decisions
+
+At my last job, I helped bring a scattered set of interface patterns into one system the whole team could rely on. I'm proud of that work.
+
+If you know of a team that needs a designer, or you'd like to see my portfolio, please send me a message. Introductions and shares help a lot.
+
+Thank you.
+=====END=====
+=====POST 03=====
+I just finished a three-month software engineering internship at a payments company in Lagos, and I'm still processing how much I learned.
+
+My main project was an internal dashboard built in React. It was the first time my code was used by real people with real deadlines. Here's what stuck with me:
+
+1. Talk to users early. My first version looked tidy, but the operations team needed filters I hadn't thought of. A 20-minute conversation saved me days of rework.
+
+2. Code review is a gift. Every comment made me a better developer. I stopped taking feedback personally and began to look forward to it.
+
+3. Small, clear pull requests get reviewed faster and break less.
+
+4. Ask for help sooner. I lost half a day once on a bug that a teammate solved in five minutes.
+
+5. Reliability matters in payments. Careful testing isn't optional when money is involved.
+
+Thank you to my mentor, Chidi, and the whole engineering team for trusting an intern with real work.
+
+I'm now heading into my final year of computer science, and I'm eager to keep building. If you have advice for a graduate starting out, I'd love to hear it.
+=====END=====
+=====POST 04=====
+We're hiring two backend engineers at our battery-recycling startup in Berlin.
+
+We're building the software that tracks, sorts, and routes used batteries so that more of their materials can return to the supply chain. It's real, physical-world impact, and the backend sits at the centre of it.
+
+What we're looking for:
+
+- Two backend engineers with strong Python and Go skills
+- People who enjoy designing reliable services and working closely with colleagues on the plant side
+
+What we offer:
+
+- Hybrid working from our Berlin office
+- Visa sponsorship for candidates who need it
+- A small team where your work ships quickly and matters
+
+If this sounds like you, or you know someone who would be a good fit, send me a message. If you can't apply but can share this post, that helps just as much.
+
+I'm happy to answer questions about the team or the work.
+=====END=====
+=====POST 05=====
+After 18 months, I've shut down my meal-kit startup in Madrid.
+
+I want to be honest about why, because I learned more from this failure than from anything I've done before.
+
+First, the unit economics never worked. Ingredients, packaging, cold-chain delivery and customer acquisition cost more than we earned per box. I kept telling myself that scale would fix it. It didn't. Growth only made the losses bigger.
+
+Second, we scaled too fast. We hired, rented a larger kitchen, and expanded to new neighbourhoods before we understood why customers stayed or left. Our churn was a warning light, and I treated it as a detail.
+
+What I'd do differently next time:
+
+1. Prove profit on a single order before chasing volume. If one box loses money, a thousand boxes lose more.
+
+2. Grow in small steps and only add cost when the numbers justify it.
+
+3. Treat retention as the main signal. Fast signups can hide a leaky product.
+
+4. Share the real numbers with my team and advisers earlier, even when they were uncomfortable.
+
+5. Keep a longer runway so I'm making decisions out of clarity, not pressure.
+
+I'm grateful to my team, our customers, and the investors who backed us. I'm sorry I couldn't give them a better ending.
+
+I'm taking a little time to rest, and then I'll build again, with much better habits.
+=====END=====
+
+=====POST 06=====
+I failed the AWS Solutions Architect Associate exam on my first try. Last month, I passed on my second.
+
+I work in IT support in Manila, so I knew the basics, but I'd studied passively and it showed in my score. This time I changed how I prepared:
+
+1. I read my first score report carefully. My weakest areas were networking and cost optimisation, so I started there.
+
+2. I built things. A small website on S3 and CloudFront, a VPC with public and private subnets, and a simple IAM setup taught me more than any video.
+
+3. I took timed practice exams and reviewed every wrong answer until I could explain why the right one was right.
+
+4. I studied for one hour every evening instead of cramming at weekends.
+
+Failing hurt, but it showed me exactly what to fix. If you're retaking an exam, don't give up. Your first attempt is useful information.
+
+Next up: moving from support into a cloud role.
+=====END=====
+=====POST 07=====
+Every job advert should include its salary range. I say this as an HR director, and I'm done pretending it's complicated.
+
+When we hide pay, we make candidates guess. Some waste hours on interviews for roles they can't afford to take. Others undersell themselves because they don't know what's reasonable. And the people with the least access to insider information, who are often women and people from underrepresented groups, lose the most.
+
+I've heard the objections. "It will upset current employees." If a range upsets them, that's a signal our pay isn't fair, and it's better to fix it than to hide it. "It weakens our negotiating position." Maybe, but it also saves everyone's time, and we still decide where in the range someone lands based on experience.
+
+Since we started publishing ranges, I've seen better-matched applicants, shorter hiring conversations, and fewer awkward surprises at offer stage.
+
+Transparency isn't a favour to candidates. It's good hiring practice.
+
+If your company still leaves salary off adverts, what's the real reason?
+=====END=====
+=====POST 08=====
+This month marks ten years at the same hospital in Toronto. I started as a staff nurse, and today I lead a unit of dedicated nurses.
+
+A lot has changed in a decade.
+
+Technology is the obvious one. Paper charts are gone, and electronic records and bedside scanning have made care safer, though they've also given us new screens to manage.
+
+The pandemic changed us more than any system. We learned how quickly a team can adapt, and how much it costs us when we don't look after each other. Conversations about burnout and mental health are now far more open on our unit, and I'm glad.
+
+Our patients are older and more complex than ten years ago, and staffing remains a constant challenge.
+
+What hasn't changed is the heart of the work: the quiet reassurance at 3 a.m., the family who needs an honest explanation, the colleague who covers your break.
+
+Thank you to every nurse, porter, physician and cleaner who has made these ten years meaningful. I'm not done yet.
+=====END=====
+=====POST 09=====
+I just got back from a security conference in Las Vegas with a full notebook and three big takeaways.
+
+1. AI-driven phishing is here. Attackers are using AI to write fluent, personalised messages with no spelling errors, and even to clone voices. The old advice to look for typos is outdated. We need stronger verification habits, phishing-resistant authentication, and training built around realistic examples.
+
+2. Zero trust in practice is less about buying a product and more about steady work. The most useful talks focused on starting small: protect your most sensitive systems first, tighten identity and device checks, and expand gradually. Teams that tried to do everything at once stalled.
+
+3. Burnout in security operations teams is a real risk. Alert fatigue, night shifts, and the feeling that one missed alert could be a disaster take a toll. Several speakers argued that sustainable staffing, better tuning of alerts, and honest conversations about workload are security controls too.
+
+The common thread: technology matters, but people and process decide whether it works.
+
+Which of these is most pressing on your team?
+=====END=====
+=====POST 10=====
+We've just launched offline mode for our learning app.
+
+Here's why it matters to me. Many of our students live in rural areas where the internet drops in and out, or isn't there at all. A lesson that freezes halfway through isn't a small annoyance. For some students, it means giving up for the day.
+
+With offline mode, learners can download lessons, quizzes and exercises while they have a connection, study without one, and sync their progress as soon as they're back online.
+
+Our team in Singapore spent months testing in low-bandwidth conditions, and we learned a lot from teachers and students who told us honestly what wasn't working.
+
+This is just the beginning. We'll keep improving it, and I'd love to hear from anyone working in education access.
+
+Thank you to the engineers, designers and researchers who made this happen.
+=====END=====
+
+
+
+
+

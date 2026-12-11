@@ -1,0 +1,13 @@
+.ratai-pill {
+  display: inline-block;
+  margin: 4px 0 6px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font: 600 12px/18px system-ui, sans-serif;
+  color: #fff;
+  cursor: help;
+}
+.ratai-pending, .ratai-too_short, .ratai-offline { background: #6b7280; }
+.ratai-likely_ai { background: #b91c1c; }
+.ratai-uncertain { background: #92400e; }
+.ratai-likely_human { background: #166534; }

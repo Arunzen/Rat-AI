@@ -1,0 +1,70 @@
+# secrets: never commit
+.env
+.env.*
+*.pem
+*.key
+
+# local tooling / private notes
+.claude/
+.superpowers/
+Docs/
+
+# python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# large or regenerable data
+data/external/
+data/features/
+artifacts/
+*.log
+
+# raw source PDFs (kept local)
+data/*.pdf
+
+# third-party data: rebuild with scripts/fetch_data.py (see README)
+data/processed/hc3_*.jsonl
+data/processed/toefl.jsonl
+# real, named LinkedIn users' posts (Kaggle): not ours to republish
+data/processed/linkedin_human.jsonl
+data/processed/li_human_*.jsonl
+# built from the private source PDFs (copyrighted excerpts)
+data/processed/linkedin_seed*.jsonl
+
+# old logo drafts
+assets/*.jpg
+
+# packed extension builds (the Chrome .crx signing key is a secret)
+*.crx
+*.zip
+
+# manuscript drafts and build files (local only)
+paper/
+# AI-written seed posts and the first author's hand edits of them (built from the private PDFs)
+data/human_edit/
+# the same seed posts rewritten in the first author's voice (test T16)
+data/voice_rewrite/
+# truncated / flattened copies of the sets above (scripts/extra_experiments.py)
+data/processed/derived/
+# third-party tool cloned for local use, not part of RAT-AI
+humanizer/
+# results from before the placeholder fix, superseded by results/*.json
+results/before_placeholder_fix/
