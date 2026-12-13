@@ -348,3 +348,51 @@ if "E9" in EX:  # ---- every text cut to the same N words ----
     fig.legend(h, lab, ncol=4, loc="upper center", bbox_to_anchor=(0.5, 1.07))
     fig.tight_layout()
     save(fig, "fig_length")
+
+if "E13" in EX:  # ---- graphical abstract: Elsevier's 13 x 5 cm panel, the main result at a glance ----
+    GA = ["style_only", "perplexity-only", "RoBERTa-OpenAI (0.5)"]
+    GA_NAME = {"style_only": "Stylometry", "perplexity-only": "Perplexity", "RoBERTa-OpenAI (0.5)": "RoBERTa"}
+    fresh, n_fresh = EX["E13"]["results"], sum(EX["E13"]["n_posts"].values())
+    auc = {s: [R[T1][s]["roc_auc"], R[T2B][s]["roc_auc"], fresh[s]["auc"][0]] for s in GA}
+    fig = plt.figure(figsize=(13 / 2.54, 5 / 2.54))
+    fig.text(0.015, 0.965, "AI-text detectors that ace a benchmark falter on LinkedIn posts",
+             fontsize=8.5, weight="bold", color=INK, va="top")
+    fig.text(0.015, 0.87, "Deploy a detector there only as a triage aid that may abstain",
+             fontsize=7.5, color=INK2, va="top")
+    ax = fig.add_axes([0.1, 0.2, 0.42, 0.57])
+    for s in GA:
+        ax.plot(range(3), auc[s], color=COLOR[s], lw=1.8, marker=MARKER[s], ms=5.5, mec="white", mew=0.8, zorder=3)
+    hc3 = math.floor(min(v[0] for v in auc.values()) * 100) / 100
+    ax.text(0, 1.03, f"all ≥ {hc3:.2f}", ha="center", va="bottom", fontsize=7, color=INK)
+    for s, off, ha, va in zip(GA, [(0, 6), (5, -4), (0, -6)], ["center", "left", "center"], ["bottom", "top", "top"]):
+        ax.annotate(f"{auc[s][1]:.2f}", (1, auc[s][1]), xytext=off, textcoords="offset points",
+                    ha=ha, va=va, fontsize=7, color=INK)  # the LinkedIn values, placed clear of the lines
+    ends = sorted([auc[s][2], auc[s][2], s] for s in GA)
+    for i in range(1, len(ends)):  # nudge end labels apart so close values stay readable
+        ends[i][1] = max(ends[i][1], ends[i - 1][1] + 0.1)
+    for v, y, s in ends:
+        ax.text(2.12, y, f"{GA_NAME[s]} {v:.2f}", fontsize=7, color=INK, va="center")
+    ax.axhline(0.5, color=INK2, lw=0.8, ls=(0, (4, 3)), zorder=1)
+    ax.text(-0.25, 0.52, "chance", fontsize=6.8, color=INK2, va="bottom")
+    ax.set_xticks(range(3), ["HC3\nbenchmark", f"LinkedIn,\n{len(n_gen)} assistants",
+                             f"Fresh posts,\n{len(EX['E13']['assistants'])} newer assistants"], fontsize=7)
+    ax.set_xlim(-0.3, 2.15)
+    style(ax, "ROC-AUC", 1.1)
+    ax.set_ylim(0.08, 1.1)
+    ax.set_yticks([0.25, 0.5, 0.75, 1.0])
+    ax.tick_params(labelsize=7)
+    ax.yaxis.label.set_size(7.5)
+    side = fig.add_axes([0.71, 0.06, 0.28, 0.72], xlim=(0, 1), ylim=(0, 1))
+    side.axis("off")
+    T = R[T2B]["style_only"]
+    stats = [("perplexity-only", f"{auc['perplexity-only'][1]:.2f}", "perplexity AUC on\nLinkedIn: chance"),
+             ("style_only", f"{T['recall']:.0%}", f"of AI posts caught by\nstylometry, {T['fpr']:.1%} FPR"),
+             ("style_only", f"{fresh['style_only']['tp']} of {n_fresh}", "fresh AI posts caught")]
+    for i, (s, big, small) in enumerate(stats):
+        y = 0.99 - i * 0.36
+        side.plot([0.03], [y - 0.05], marker=MARKER[s], ms=5.5, color=COLOR[s], mec="white", mew=0.8, ls="none")
+        side.text(0.1, y, big, fontsize=11, weight="bold", color=INK, va="top")
+        side.text(0.1, y - 0.12, small, fontsize=6.8, color=INK2, va="top", linespacing=1.15)
+    for ext in ("pdf", "png"):  # no bbox_inches: the panel must stay exactly 13 x 5 cm
+        fig.savefig(FIG / f"fig_graphical_abstract.{ext}")
+    plt.close(fig)
